@@ -1,0 +1,8 @@
+{
+  "name": "Ahmad Canteen",
+  "description": "100% offline Factory Canteen Management & Khata Ledger app with DigiKhata-inspired UI, quick POS billing, worker Udhaar tracking, barcode card scanning, CSV import/export, and phone-to-phone JSON backup/restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
